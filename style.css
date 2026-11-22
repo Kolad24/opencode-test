@@ -334,3 +334,19 @@ body {
   .app { gap: 14px; }
   .calc, .side { width: 100%; max-width: 460px; }
 }
+
+@media (max-width: 480px) {
+  body { padding: 12px; }
+  .calc { padding: 12px; border-radius: 16px; }
+  .screen { min-height: 88px; padding: 10px 12px; border-radius: 12px; }
+  .expr { font-size: 22px; min-height: 28px; }
+  .result { font-size: 15px; min-height: 20px; }
+  .btn { height: 48px; font-size: 15px; }
+  .btn.num { font-size: 17px; }
+  .btn.op  { font-size: 17px; }
+  .btn.fn  { font-size: 11px; }
+  .btn.eq { font-size: 18px; }
+  .btn.mode { font-size: 11px; }
+  #navRow > .btn { width: 50px; }
+  .side { border-radius: 16px; padding: 12px; }
+}
