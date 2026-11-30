@@ -61,7 +61,13 @@
           </div>
           <div class="field">
             <label for="signup-password">Create a password</label>
-            <input id="signup-password" name="password" type="password" placeholder="At least 10 characters" autocomplete="new-password" minlength="10" required>
+            <input id="signup-password" name="password" type="password" placeholder="At least 10 characters" autocomplete="new-password" minlength="10" pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{10,}" title="Use at least 10 characters, including one capital letter, one number and one symbol." aria-describedby="password-rules" data-password-rules required>
+            <ul class="password-rules" id="password-rules" aria-live="polite">
+              <li data-rule="length">10+ characters</li>
+              <li data-rule="upper">1 capital letter</li>
+              <li data-rule="number">1 number</li>
+              <li data-rule="symbol">1 symbol</li>
+            </ul>
           </div>
           <div class="field">
             <label class="checkbox"><input type="checkbox" name="terms" required> I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>.</label>

@@ -36,6 +36,45 @@
     });
   }
 
+  /* Password requirements: 10+ chars, one capital, one number, one symbol */
+  var password = document.querySelector("input[data-password-rules]");
+  if (password) {
+    var ruleList = document.getElementById(password.getAttribute("aria-describedby"));
+    var rules = {
+      length: function (value) { return value.length >= 10; },
+      upper: function (value) { return /[A-Z]/.test(value); },
+      number: function (value) { return /[0-9]/.test(value); },
+      symbol: function (value) { return /[^A-Za-z0-9]/.test(value); }
+    };
+
+    var validatePassword = function () {
+      var value = password.value;
+      var allMet = true;
+
+      Object.keys(rules).forEach(function (key) {
+        var met = rules[key](value);
+        if (!met) allMet = false;
+        if (ruleList) {
+          var item = ruleList.querySelector('[data-rule="' + key + '"]');
+          if (item) item.classList.toggle("is-met", met);
+        }
+      });
+
+      password.setCustomValidity(allMet ? "" :
+        "Password must include at least 10 characters, one capital letter, one number and one symbol.");
+    };
+
+    password.addEventListener("input", validatePassword);
+    password.addEventListener("blur", validatePassword);
+    validatePassword();
+
+    if (password.form) {
+      password.form.addEventListener("reset", function () {
+        window.setTimeout(validatePassword, 0);
+      });
+    }
+  }
+
   /* Demo forms: no backend, so confirm locally instead of navigating away */
   document.querySelectorAll("form[data-demo-form]").forEach(function (form) {
     form.addEventListener("submit", function (event) {
