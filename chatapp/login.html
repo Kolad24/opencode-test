@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in - Chatapp</title>
+<meta name="description" content="Log in to your Chatapp workspace and pick up where your team left off.">
+<meta name="theme-color" content="#20332F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+<section class="auth-page">
+  <div class="container">
+    <div class="header">
+      <a href="index.html" class="logo">Chat<span>app</span></a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="site-nav">
+        <a href="product.html">Product</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" aria-current="page">Log in</a>
+        <a href="signup.html" class="pill">Free trial</a>
+      </nav>
+    </div>
+
+    <div class="auth-grid">
+      <div class="auth-panel">
+        <nav class="breadcrumb dark" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Log in</span></nav>
+        <h1>Welcome back</h1>
+        <p class="auth-sub">Log in to pick up where your team left off.</p>
+
+        <form data-demo-form data-success="This is a demo - no session was created. In production you would land in your workspace.">
+          <div class="field">
+            <label for="login-email">Work email</label>
+            <input id="login-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input id="login-password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required>
+          </div>
+          <div class="auth-row">
+            <label class="checkbox"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="support.html">Forgot password?</a>
+          </div>
+          <button class="btn btn-dark" type="submit">Log in</button>
+          <p class="form-note"></p>
+        </form>
+
+        <div class="divider">or continue with</div>
+        <div class="sso-row">
+          <a class="sso-btn" href="signup.html">Google</a>
+          <a class="sso-btn" href="signup.html">Microsoft</a>
+        </div>
+
+        <p class="auth-alt">New to Chatapp? <a href="signup.html">Start a free trial</a></p>
+      </div>
+
+      <aside class="auth-aside">
+  <div>
+    <span class="eyebrow">Trusted by 5,200 teams</span>
+    <h2>The last team chat you will ever need.</h2>
+    <p class="quote">"We moved three tools into Chatapp in a weekend. The team actually uses it, and nobody has asked to go back."</p>
+    <div class="quote-by">
+      <img src="assets/avatar-1.png" alt="">
+      <div><b>Maya Chen</b><span>Head of Operations, Northwind</span></div>
+    </div>
+  </div>
+  <ul class="check-list light">
+    <li>99.99% uptime over the last 12 months</li>
+    <li>SOC 2-ready controls and SSO</li>
+    <li>Support that replies in under two hours</li>
+  </ul>
+</aside>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Need a hand getting in?</h2>
+        <p>Our support team can help with passwords, SSO and workspace access.</p>
+      </div>
+      <div class="btn-row">
+        <a href="support.html" class="btn btn-light">Visit support</a>
+        <a href="contact.html" class="btn btn-ghost-light">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo-dark">Chatapp</a>
+        <p>The last team chat you<br>will ever need</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Help</h3>
+        <a href="support.html">Support</a>
+        <a href="knowledgebase.html">Knowledgebase</a>
+        <a href="tutorials.html">Tutorials</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Features</h3>
+        <a href="screen-sharing.html">Screen Sharing</a>
+        <a href="mobile-apps.html">iOS &amp; Android Apps</a>
+        <a href="file-sharing.html">File Sharing</a>
+        <a href="user-management.html">User Management</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <a href="about.html">About Us</a>
+        <a href="careers.html">Career</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <a href="mailto:Info@chatapp.com">Info@chatapp.com</a>
+        <a href="tel:1300488567">1-300-488-567</a>
+        <p class="address">60 Ajah Lagos State,<br>Nigeria.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">&copy; Copyright ChatApp.Inc.</p>
+
+      <nav class="legal" aria-label="Legal">
+        <a href="terms.html">Terms Of Service</a>
+        <a href="privacy.html">Privacy Policy.</a>
+        <a href="partners.html">Partners &amp; Affiliates</a>
+        <a href="sitemap.html">Sitemap</a>
+      </nav>
+
+      <div class="socials">
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn" class="social" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="#2E7BB6"/>
+            <path d="M10.9 12.5h3.1v10h-3.1zm1.55-5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM16.6 12.5h3v1.4c.5-.9 1.6-1.7 3.2-1.7 2.4 0 3.6 1.5 3.6 4.3v6h-3.1v-5.5c0-1.4-.5-2.2-1.7-2.2-1.1 0-1.9.8-1.9 2.2v5.5h-3.1z" fill="#fff"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/" aria-label="Instagram" class="social" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <defs>
+              <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#F9CE34"/>
+                <stop offset=".5" stop-color="#EE2A7B"/>
+                <stop offset="1" stop-color="#6228D7"/>
+              </linearGradient>
+            </defs>
+            <circle cx="16" cy="16" r="16" fill="url(#ig-grad)"/>
+            <rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="1.7"/>
+            <circle cx="16" cy="16" r="3.7" fill="none" stroke="#fff" stroke-width="1.7"/>
+            <circle cx="20.9" cy="11.1" r="1" fill="#fff"/>
+          </svg>
+        </a>
+        <a href="https://x.com/" aria-label="X (Twitter)" class="social" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="#D3E7F7"/>
+            <path d="M24.4 10.4c-.6.3-1.3.5-2 .6.7-.4 1.3-1.1 1.5-1.9-.7.4-1.4.7-2.2.9a3.4 3.4 0 0 0-5.8 3.1 9.6 9.6 0 0 1-7-3.6 3.4 3.4 0 0 0 1 4.5c-.5 0-1-.2-1.5-.4 0 1.6 1.1 3 2.7 3.3-.5.1-1 .2-1.5.1a3.4 3.4 0 0 0 3.2 2.4 6.8 6.8 0 0 1-5.1 1.4 9.6 9.6 0 0 0 5.2 1.5c6.2 0 9.7-5.2 9.7-9.7v-.4c.7-.5 1.3-1.2 1.8-1.9z" fill="#4FA9E8"/>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/" aria-label="Facebook" class="social" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="16" fill="#CFE0F2"/>
+            <path d="M17.7 26v-7.4h2.5l.4-2.9h-2.9v-1.8c0-.8.2-1.4 1.4-1.4h1.5V9.8c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.1h-2.5v2.9h2.5V26z" fill="#3B74C9"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
