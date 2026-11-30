@@ -438,10 +438,10 @@ summary:focus-visible {
 }
 
 .lead {
-  max-width: 656px;
+  max-width: 800px;
   margin: 46px auto 0;
-  font-size: 17px;
-  line-height: 1.9;
+  font-size: 22px;
+  line-height: 1.8;
   color: var(--muted);
 }
 
@@ -892,7 +892,7 @@ summary:focus-visible {
 
   .lead {
     margin-top: 28px;
-    font-size: 17px;
+    font-size: 18px;
   }
 
   .mockup-wrap {
@@ -1020,7 +1020,7 @@ summary:focus-visible {
   }
 
   .lead {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .business h2 {
