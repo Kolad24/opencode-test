@@ -886,6 +886,11 @@
   color: var(--dark);
 }
 
+.field .optional {
+  font-weight: 400;
+  color: var(--muted-2);
+}
+
 .field input,
 .field select,
 .field textarea {
