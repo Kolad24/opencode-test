@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Chatapp">
+  <rect width="64" height="64" rx="15" fill="#20332F"/>
+  <path d="M13 20.5A8.5 8.5 0 0 1 21.5 12h21A8.5 8.5 0 0 1 51 20.5v13a8.5 8.5 0 0 1-8.5 8.5H31L20 50v-8.6A8.5 8.5 0 0 1 13 33.5Z" fill="#89A45D"/>
+  <path d="M24 23.5h16M24 30h10" stroke="#20332F" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

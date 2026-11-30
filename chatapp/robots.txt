@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kolad24.github.io/opencode-test/chatapp/sitemap.xml
