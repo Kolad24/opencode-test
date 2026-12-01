@@ -309,8 +309,8 @@ summary:focus-visible {
 
 .dots {
   position: absolute;
-  background-image: radial-gradient(circle, var(--dot-color, var(--olive)) 3px, transparent 3.2px);
-  background-size: 19px 19px;
+  background-image: radial-gradient(circle, var(--dot-color, var(--olive)) 2.5px, transparent 2.7px);
+  background-size: 20px 20px;
   background-position: 0 0;
   z-index: 0;
   pointer-events: none;
@@ -331,8 +331,8 @@ summary:focus-visible {
 }
 
 .hero-art .dots {
-  background-image: radial-gradient(circle, var(--dot-color, var(--olive)) 0.5cqw, transparent 0.54cqw);
-  background-size: 3.1667cqw 3.1667cqw;
+  background-image: radial-gradient(circle, var(--dot-color, var(--olive)) 0.42cqw, transparent 0.46cqw);
+  background-size: 3.3333cqw 3.3333cqw;
 }
 
 .bubble {
@@ -937,14 +937,14 @@ summary:focus-visible {
 
   .dots-biz-1 {
     left: 0;
-    top: -40px;
+    top: -52px;
     width: 140px;
     height: 46px;
   }
 
   .dots-biz-2 {
     right: 0;
-    bottom: -60px;
+    bottom: -84px;
     width: 110px;
     height: 76px;
   }
